@@ -1,0 +1,11 @@
+{
+  "name": "teste-js-vulneravel",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.4",
+    "jsonwebtoken": "8.5.0"
+  }
+}

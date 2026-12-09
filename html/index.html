@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teste vulnerável</title>
+  <!-- script carregado por HTTP (sem TLS, sem integrity) -->
+  <script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <img src="logo.png">
+  <div id="saudacao"></div>
+
+  <a href="https://exemplo.com" target="_blank">link externo</a>
+
+  <form action="http://exemplo.com/login" method="get">
+    <input type="text" name="usuario">
+    <input type="password" name="senha">
+    <button>Entrar</button>
+  </form>
+
+  <script>
+    // DOM XSS: conteúdo da URL inserido direto no HTML
+    var nome = decodeURIComponent(location.hash.substring(1));
+    document.getElementById('saudacao').innerHTML = 'Olá ' + nome;
+    document.write('<p>' + location.search + '</p>');
+    setTimeout('console.log("string em setTimeout")', 100);
+  </script>
+</body>
+</html>

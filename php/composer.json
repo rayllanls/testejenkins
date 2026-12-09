@@ -1,0 +1,7 @@
+{
+  "name": "exemplo/teste-php-vulneravel",
+  "require": {
+    "guzzlehttp/guzzle": "6.5.0",
+    "phpmailer/phpmailer": "5.2.18"
+  }
+}

@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  color: #444;
+}
+
+.titulo {
+  font-size: 20px !important;
+}
+
+.vazio {
+}
+
+.titulo {
+  font-weight: bold;
+}
+
+a {
+  color: #12345;
+}
+
+p {
+  margin: 0px 0px 0px 0px;
+  widht: 100%;
+}
